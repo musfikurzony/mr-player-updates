@@ -1,0 +1,10 @@
+{
+  "version": "2.6.0",
+  "apkBuild": 9,
+  "apkUrl": "https://github.com/musfikurzony/mr-player-updates/releases/download/build-9/MR-Player-v2.6.0-build9.apk",
+  "webBuild": 9,
+  "webUrl": "https://github.com/musfikurzony/mr-player-updates/releases/download/build-9/MR-Player-web-build9.zip",
+  "webSha256": "26e6690521ddf11afb56604b910b71079a1e0ac1554f118e383b92d451a1226a",
+  "nativeHash": "4314493ee60080ff",
+  "date": "2026-12-19T17:28:11.167Z"
+}
