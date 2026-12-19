@@ -1,10 +1,10 @@
 {
   "version": "2.6.0",
-  "apkBuild": 10,
-  "apkUrl": "https://github.com/musfikurzony/mr-player-updates/releases/download/build-10/MR-Player-v2.6.0-build10.apk",
-  "webBuild": 10,
-  "webUrl": "https://github.com/musfikurzony/mr-player-updates/releases/download/build-10/MR-Player-web-build10.zip",
-  "webSha256": "801fa32595d39835d58bee9acd167d00254f6f5c8e25b46313fecee26a1f037d",
+  "apkBuild": 11,
+  "apkUrl": "https://github.com/musfikurzony/mr-player-updates/releases/download/build-11/MR-Player-v2.6.0-build11.apk",
+  "webBuild": 11,
+  "webUrl": "https://github.com/musfikurzony/mr-player-updates/releases/download/build-11/MR-Player-web-build11.zip",
+  "webSha256": "ad01c95f82b76efcafa35ba0d65838baf1311512785dafb1f1926bd6c7d5fe32",
   "nativeHash": "4314493ee60080ff",
-  "date": "2026-12-19T17:52:54.674Z"
+  "date": "2026-12-19T18:02:40.129Z"
 }
